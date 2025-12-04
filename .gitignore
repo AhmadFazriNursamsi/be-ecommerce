@@ -1,0 +1,164 @@
+# =============================================================================
+# GO - Binaries dan executable
+# =============================================================================
+# Nama default binary yang dihasilkan go build/install
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.out
+
+# Nama folder binary (beberapa orang suka buat folder bin/)
+bin/
+build/
+dist/
+
+# Test binary, dihasilkan saat running "go test -c"
+*.test
+*.prof
+
+# Coverage files
+*.cover
+coverage*.out
+coverage.html
+
+# =============================================================================
+# Go workspace / module files
+# =============================================================================
+# go.sum boleh di-commit (recommended), tapi kalau mau ignore juga boleh
+# go.sum
+
+# go.work (workspace mode Go 1.18+)
+go.work
+go.work.sum
+
+# Temporary folder yang kadang dibuat go mod
+tmp/
+temp/
+
+# =============================================================================
+# Dependency directories (jika pakai vendoring)
+# =============================================================================
+/vendor/
+# Godep (lama)
+/Godeps/
+# Dep (lama)
+.dep/
+
+# =============================================================================
+# IDE & Editor
+# =============================================================================
+# VS Code
+.vscode/
+!.vscode/settings.json      # boleh di-commit kalau mau share config team
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# GoLand / IntelliJ
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*#
+.#*
+\#*#
+
+# Nano
+*.nano_backup
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# =============================================================================
+# OS generated files
+# =============================================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# =============================================================================
+# Tools & Misc
+# =============================================================================
+# Air (hot reload)
+.tmp/
+air.toml          # biasanya ingin di-commit, jadi tidak di-ignore
+
+# Delve debugger
+debug.test
+debug
+
+# goreleaser
+.goreleaser.yml   # biasanya ingin di-commit
+
+# Revive, staticcheck, golangci-lint cache
+.revive.toml
+.golangci.yml
+staticcheck.conf
+
+# nfpm, garble, dll (cache)
+.cache/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Log files
+*.log
+
+# Benchmark old files
+Benchmark*
+
+# =============================================================================
+# Optional: kalau kamu pakai Makefile atau script build khusus
+# =============================================================================
+# /out/
+/target/
+
+# =============================================================================
+# Rekomendasi versi minimal (bisa langsung copy-paste ini saja)
+# =============================================================================
+
+# Jika ingin versi paling ringkas dan sudah cukup untuk 99% proyek Go:
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*.prof
+
+bin/
+build/
+dist/
+
+go.work
+go.work.sum
+
+/vendor/
+
+.vscode/
+.idea/
+*.iml
+
+.DS_Store
+Thumbs.db
+
+.env
+*.log
